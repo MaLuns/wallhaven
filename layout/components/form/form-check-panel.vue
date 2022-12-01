@@ -86,21 +86,20 @@ export default {
     }
 
     .respicker-label-item {
-
-        background-color: #444444;
-        color: #aaa;
-        border-radius: 2px;
         cursor: pointer;
+        border-radius: 4px;
         padding: 6px 10px;
-        box-shadow: 2px 2px 6px 0px #07182bd1;
+        border: 1px solid var(--respicker-border-color);
+        color: var(--respicker-color);
 
         +.respicker-label-item {
             margin-top: 5px;
         }
 
         &.active {
-            color: #fff;
-            background-color: #5a5764;
+            color: var(--respicker-acvite-color);
+            border: 1px solid var(--respicker-acvite-border-color);
+            background-color: var(--respicker-acvite-bg-color);
         }
     }
 }
